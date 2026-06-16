@@ -1,0 +1,24 @@
+{
+  "name": "ej-html-css",
+  "version": "1.0.0",
+  "description": "Site de PetShop",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/RomeroNog/EJ-html-css.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/RomeroNog/EJ-html-css/issues"
+  },
+  "homepage": "https://github.com/RomeroNog/EJ-html-css#readme",
+  "devDependencies": {
+    "typescript": "^6.0.3"
+  }
+}
