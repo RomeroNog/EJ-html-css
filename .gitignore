@@ -1,0 +1,11 @@
+#Dependências e build
+node_modules/
+dist/
+
+#Logs do npm
+npm-debug.log*
+
+#Arquivos do sistema
+.DS_Store
+Thumbs.db
+.vscode/
